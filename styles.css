@@ -1,0 +1,108 @@
+/*CSS by Sarah Aldridge*/
+/* Color Palette 
+warm Beige: #D4C2AD
+Peach: #D7A184
+Soft Cream: #EFDFCC
+Dusty Rose: #BA8E7A
+Moss Green: #66796B
+*/
+
+/* GLOBAL (base) MOBILE First */
+
+body{
+  background-color: #EFDFCC;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EFDFCC;
+    color: #393A34;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #D4C2AD;
+    color: #393A34;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #66796B;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+nav {
+    background-color: #66796B;
+    padding: 18px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: #EFDFCC;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #D7A184;
+}
+
+main {
+    background-color: #EFDFCC;
+    min-height: 60vh;
+    padding: 50px 10%;
+}
+
+footer {
+    background-color: #D4C2AD;
+    color: #393A34;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #66796B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #BA8E7A;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 30px 5%;
+    }
+}
