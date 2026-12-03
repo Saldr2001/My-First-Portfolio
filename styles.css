@@ -8,10 +8,6 @@ Moss Green: #66796B
 */
 
 /* GLOBAL (base) MOBILE First */
-
-body{
-  background-color: #EFDFCC;
-}
 * {
     margin: 0;
     padding: 0;
@@ -22,26 +18,25 @@ body {
     background-color: #EFDFCC;
     color: #393A34;
     font-family: Georgia, serif;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 header {
     background-color: #D4C2AD;
     color: #393A34;
     text-align: center;
-    padding: 60px 20px;
+    padding: 65px 20px;
 }
 
 header h1 {
     font-size: 2.8rem;
-    margin-bottom: 10px;
     letter-spacing: 2px;
 }
 
 header p {
     color: #66796B;
     font-size: 1.1rem;
-    letter-spacing: 1px;
+    margin-top: 10px;
 }
 
 nav {
@@ -50,10 +45,11 @@ nav {
 }
 
 nav ul {
-    list-style: none;
     display: flex;
     justify-content: center;
-    gap: 40px;
+    align-items: center;
+    gap: 45px;
+    list-style: none;
 }
 
 nav a {
@@ -68,41 +64,167 @@ nav a:hover {
 }
 
 main {
-    background-color: #EFDFCC;
+    max-width: 1050px;
     min-height: 60vh;
-    padding: 50px 10%;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+main h2 {
+    color: #66796B;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+main h3 {
+    color: #BA8E7A;
+    font-size: 1.4rem;
+    margin: 20px 0 12px;
+}
+
+main p {
+    margin-bottom: 25px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+main ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+main li {
+    margin-bottom: 10px;
+}
+
+section {
+    background-color: #D4C2AD;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #66796B;
+}
+
+section h2 {
+    color: #66796B;
 }
 
 footer {
     background-color: #D4C2AD;
     color: #393A34;
     text-align: center;
-    padding: 25px 20px;
+    padding: 30px 20px;
     margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 5px;
 }
 
 footer a {
     color: #66796B;
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.3s ease;
 }
 
 footer a:hover {
     color: #BA8E7A;
 }
 
+body:has(main > p) main {
+    text-align: center;
+    max-width: 900px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+body:has(main > p) main p {
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+body:has(main > section > h2:only-child) > h2 {
+    max-width: 850px;
+    margin: 35px auto 15px;
+    padding: 0 25px;
+    color: #66796B;
+    font-size: 2rem;
+}
+
+body:has(main > section > h2:only-child) > p {
+    max-width: 850px;
+    margin: 0 auto 60px;
+    padding: 0 25px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+body:has(main > section > p) main section {
+    background-color: #D4C2AD;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #66796B;
+}
+
+body:has(main > section > p) main section h2 {
+    color: #66796B;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #BA8E7A;
+    padding-bottom: 10px;
+}
+
+body:has(main > section > img) main section {
+    text-align: center;
+    background-color: #D4C2AD;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+body:has(main > section > img) main section img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    min-height: 200px;
+    object-fit: cover;
+    margin: 20px auto 0;
+    border-radius: 10px;
+    background-color: #EFDFCC;
+}
+
+body:has(main > section > img) main {
+    white-space: pre-line;
+}
+
 @media (max-width: 600px) {
+    header {
+        padding: 45px 15px;
+    }
+
     header h1 {
         font-size: 2rem;
     }
 
     nav ul {
         flex-direction: column;
-        align-items: center;
         gap: 12px;
     }
 
     main {
-        padding: 30px 5%;
+        padding: 35px 20px;
+    }
+
+    main h2 {
+        font-size: 1.6rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    body:has(main > section > h2:only-child) > h2,
+    body:has(main > section > h2:only-child) > p {
+        padding-left: 20px;        padding-right: 20px;
     }
 }
